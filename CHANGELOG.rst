@@ -1,5 +1,9 @@
 zoomdata-formula
 ================
+26.4.0 (2026-December-15)
+
+- New quarter release (2026.4) no significant changes
+
 26.3.0 (2026-September-29)
 
 - New quarter release (2026.3) no significant changes
